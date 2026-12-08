@@ -1,11 +1,11 @@
 # Project Aesclepius: 2026 Healthcare Simulator
-### 🏆 Built for the DubsTech Datathon
+### 🏆 3rd place of 400+ competitors, DubsTech Datathon 2026
 
 ## 🏥 Overview
 Project Aesclepius is a predictive simulation engine designed to model healthcare resource allocation in a post-crisis economy. By 2026, healthcare demand is projected to outpace supply. This tool allows policymakers and hospital administrators to test "Safety Net" strategies, balancing the competing goals of economic efficiency and human compassion.
 
 ## 🚀 Quick Start
-1.  **Read the docs*: [Technical Explainer Notebook](tech_explainer.ipynb)
+1.  **Read the docs**: [Technical Explainer Notebook](tech_explainer.ipynb)
 2.  **Run the Simulation**: [Launch Streamlit App](https://project-aesclepius.streamlit.app)
 
 ## 🧠 The Technology
